@@ -140,11 +140,21 @@ h1 {
   background: #ffffff;
 }
 
-.icon-box i,
-.icon-box svg {
+.icon-box i {
   width: 24px;
   height: 24px;
   stroke-width: 1.8;
+}
+
+/* ---------- Inline SVG coverage icons ---------- */
+.icon-box svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .card-number {
