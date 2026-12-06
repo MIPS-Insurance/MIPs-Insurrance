@@ -215,6 +215,20 @@
     border-bottom: 1px solid var(--line);
   }
 
+  .coverage-card {
+    min-height: 330px;
+    padding-right: 34px;
+  }
+
+  .coverage-card::before {
+    right: 18px;
+    bottom: 58px;
+  }
+
+  .coverage-card p {
+    max-width: 210px;
+  }
+
   .coverage-card::before {
     right: 20px;
     width: 82px;

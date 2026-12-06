@@ -115,6 +115,8 @@ h1 {
 .coverage-card {
   overflow: hidden;
   background: #ffffff;
+  position: relative;
+  padding-right: 120px;
 }
 
 .coverage-card.featured {
@@ -278,6 +280,7 @@ h1 {
 .coverage-card p {
   font-size: 15px;
   line-height: 1.7;
+  max-width: 220px;
 }
 
 .coverage-card h3 {
