@@ -21,9 +21,36 @@ window.addEventListener('scroll', () => {
 
 const form = document.querySelector('#quoteForm');
 const status = document.querySelector('.form-status');
-form.addEventListener('submit', event => {
-  event.preventEvent ? event.preventEvent() : event.preventDefault();
-  const name = new FormData(form).get('name').trim();
-  status.textContent = `Thank you${name ? `, ${name}` : ''}! An MIPS advisor will contact you shortly.`;
-  form.reset();
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+
+  const submitButton = form.querySelector('button[type="submit"]');
+  submitButton.disabled = true;
+  submitButton.textContent = 'Sending...';
+  status.textContent = '';
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 12000);
+
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { Accept: 'application/json' },
+      signal: controller.signal
+    });
+
+    if (!response.ok) throw new Error('Submission failed');
+
+    const name = new FormData(form).get('name').trim();
+    status.textContent = `Thank you${name ? `, ${name}` : ''}! An MIPS advisor will contact you shortly.`;
+    form.reset();
+  } catch (error) {
+    status.textContent = 'Sorry, your request could not be sent. Please try again.';
+  } finally {
+    clearTimeout(timeout);
+    submitButton.disabled = false;
+    submitButton.innerHTML = 'Request a quote <span>→</span>';
+  }
 });
