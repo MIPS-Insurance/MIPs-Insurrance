@@ -256,6 +256,46 @@ h1 {
   grid-column: 1 / -1;
 }
 
+/* ---------- Readability and supporting copy ---------- */
+.hero-copy > p {
+  max-width: 540px;
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.section-head > p,
+.why-lead {
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.coverage-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.coverage-card h3 {
+  font-size: 20px;
+}
+
+.benefit h3 {
+  font-size: 17px;
+}
+
+.benefit p {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.quote-copy p {
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.quote-form label {
+  font-size: 13px;
+}
+
 /* ---------- Footer ---------- */
 .about {
   background: #ffffff;
