@@ -1,0 +1,299 @@
+/* ============================================================
+   MIPS Insurance — Burgundy Theme
+   This file changes colors, photos, icons, and card styling.
+   Base layout rules remain in styles.css.
+   ============================================================ */
+
+:root {
+  --burgundy: #6f1831;
+  --burgundy-dark: #451020;
+  --burgundy-light: #9b4057;
+  --rose: #eadce0;
+  --cream: #faf8f4;
+  --gold: #c6a15b;
+  --charcoal: #24191c;
+  --muted: #75656a;
+  --line: #e8dde0;
+}
+
+/* ---------- Page colors and fonts ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--charcoal);
+}
+
+/* ---------- Header and navigation ---------- */
+.header {
+  background: rgba(250, 248, 244, 0.96);
+  border-bottom: 1px solid rgba(111, 24, 49, 0.08);
+}
+
+.brand-mark {
+  background: var(--burgundy);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(111, 24, 49, 0.18);
+}
+
+.brand-name,
+h1 {
+  color: var(--burgundy-dark);
+}
+
+.nav a:hover,
+.text-link {
+  color: var(--burgundy);
+}
+
+.nav-quote,
+.btn-primary {
+  background: var(--burgundy);
+  border: 1px solid var(--burgundy);
+  box-shadow: 0 10px 24px rgba(111, 24, 49, 0.16);
+}
+
+.nav-quote:hover,
+.btn-primary:hover {
+  background: var(--burgundy-dark);
+}
+
+/* ---------- Hero section ---------- */
+.hero {
+  background: linear-gradient(135deg, #ffffff 0%, #f6eff1 100%);
+}
+
+.hero-glow {
+  background: rgba(155, 64, 87, 0.13);
+}
+
+.eyebrow,
+.section-kicker {
+  color: var(--burgundy-light);
+}
+
+.eyebrow span {
+  background: var(--gold);
+}
+
+.photo-card {
+  border: 10px solid rgba(255, 255, 255, 0.75);
+  border-radius: 240px 240px 20px 20px;
+  box-shadow: 0 24px 60px rgba(69, 16, 32, 0.16);
+}
+
+/* Realistic family photograph */
+.family-art {
+  background-image:
+    linear-gradient(180deg, rgba(69, 16, 32, 0.05), rgba(69, 16, 32, 0.28)),
+    url("https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85");
+  background-size: cover;
+  background-position: center;
+}
+
+.family-art > * {
+  display: none;
+}
+
+.floating-card {
+  border-left: 4px solid var(--burgundy);
+}
+
+.shield {
+  background: var(--rose);
+  color: var(--burgundy);
+}
+
+/* ---------- Insurance coverage cards ---------- */
+.coverage-grid {
+  border-color: var(--line);
+  box-shadow: 0 18px 50px rgba(69, 16, 32, 0.07);
+}
+
+.coverage-card {
+  background: #ffffff;
+}
+
+.coverage-card.featured {
+  background: var(--burgundy);
+  transform: translateY(-10px);
+  border-radius: 4px;
+  box-shadow: 0 24px 50px rgba(111, 24, 49, 0.18);
+}
+
+.coverage-card.featured p,
+.quote-copy p {
+  color: #eadde1;
+}
+
+.icon-box {
+  display: grid;
+  place-items: center;
+  background: var(--rose);
+  color: var(--burgundy);
+  box-shadow: inset 0 0 0 1px rgba(111, 24, 49, 0.08);
+}
+
+.featured .icon-box {
+  background: #ffffff;
+}
+
+.icon-box i,
+.icon-box svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 1.8;
+}
+
+.card-number {
+  color: var(--burgundy-light);
+}
+
+.featured .card-number,
+.featured > a {
+  color: #ffffff;
+}
+
+.coverage-card > a {
+  color: var(--burgundy);
+}
+
+/* ---------- Why choose MIPS section ---------- */
+.why-us {
+  background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+}
+
+.adviser-art {
+  border-radius: 8px;
+  background-image:
+    linear-gradient(180deg, rgba(69, 16, 32, 0.05), rgba(69, 16, 32, 0.22)),
+    url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85");
+  background-size: cover;
+  background-position: center;
+}
+
+.adviser-art > * {
+  display: none;
+}
+
+.why-copy {
+  color: #ffffff;
+}
+
+.why-copy .section-kicker {
+  color: #dcb9c3;
+}
+
+.why-lead,
+.benefit p {
+  color: #dfd1d5;
+}
+
+.benefit {
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.benefit > span {
+  color: #e2bec8;
+}
+
+/* ---------- Statistics ---------- */
+.stats strong {
+  color: var(--burgundy);
+}
+
+/* ---------- Quote form ---------- */
+.quote-section {
+  background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+}
+
+.quote-copy .section-kicker {
+  color: #e4bcc6;
+}
+
+.quote-form {
+  border-radius: 8px;
+  box-shadow: 0 24px 70px rgba(30, 8, 15, 0.22);
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  border: 1px solid #dacdd0;
+  background: #ffffff;
+}
+
+.quote-form input:focus,
+.quote-form select:focus,
+.quote-form textarea:focus {
+  outline: none;
+  border-color: var(--burgundy-light);
+  box-shadow: 0 0 0 3px rgba(155, 64, 87, 0.10);
+}
+
+.quote-form textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.quote-form label:nth-of-type(5) {
+  grid-column: 1 / -1;
+}
+
+.quote-form button {
+  grid-column: 2;
+  width: 100%;
+  justify-self: end;
+}
+
+.form-status {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Footer ---------- */
+.about {
+  background: #ffffff;
+}
+
+footer {
+  background: #311019;
+}
+
+.footer-brand .brand-mark {
+  background: var(--gold);
+  color: var(--burgundy-dark);
+}
+
+/* ---------- Mobile adjustments ---------- */
+@media (max-width: 900px) {
+  .coverage-card.featured {
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-card {
+    border-width: 6px;
+  }
+
+  .coverage-card.featured {
+    box-shadow: none;
+  }
+
+  .quote-form {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-form label,
+  .quote-form label:nth-of-type(5),
+  .quote-form button,
+  .form-status {
+    grid-column: 1 / -1;
+  }
+
+  .quote-form button {
+    width: 100%;
+  }
+}
