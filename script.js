@@ -57,3 +57,8 @@ form.addEventListener('submit', async event => {
     submitButton.innerHTML = 'Request a quote <span>→</span>';
   }
 });
+
+// Render realistic Lucide line icons
+window.addEventListener('DOMContentLoaded', () => {
+  if (window.lucide) window.lucide.createIcons();
+});
