@@ -1,4 +1,9 @@
-// Mobile navigation menu
+// ============================================================
+// MIPS Insurance — JavaScript behavior
+// Sections: mobile menu, header scroll state, quote form, icons
+// ============================================================
+
+// Mobile navigation menu: open/close the menu and close after a link is selected
 const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 
@@ -8,6 +13,7 @@ menuToggle.addEventListener('click', () => {
   nav.classList.toggle('open');
 });
 
+// Close mobile navigation when a visitor chooses a page section
 document.querySelectorAll('.nav a').forEach(link => {
   link.addEventListener('click', () => {
     nav.classList.remove('open');
@@ -15,13 +21,13 @@ document.querySelectorAll('.nav a').forEach(link => {
   });
 });
 
-// Header shadow while scrolling
+// Header shadow: appear when the visitor scrolls down
 const header = document.querySelector('.header');
 window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// Quote form submission through Formspree
+// Quote form submission: send fields to Formspree and show success/error text
 const form = document.querySelector('#quoteForm');
 const status = document.querySelector('.form-status');
 
@@ -41,7 +47,7 @@ form.addEventListener('submit', async event => {
     const subject = formData.get('subject')?.trim();
     const customerEmail = formData.get('email')?.trim();
 
-    // Use the brief description as the email subject and enable replies to the customer.
+    // Email subject and reply address: make each request easy to identify and answer
     formData.set('_subject', subject ? `MIPS Quote: ${subject}` : 'New MIPS Insurance Quote Request');
     formData.set('_replyto', customerEmail || '');
 
@@ -66,7 +72,7 @@ form.addEventListener('submit', async event => {
   }
 });
 
-// Render realistic Lucide line icons. Retry briefly if the CDN script loads late.
+// Optional icon rendering: initializes Lucide icons when the library is available
 function renderLucideIcons(){
   if (window.lucide) window.lucide.createIcons({attrs:{'aria-hidden':'true'}});
 }

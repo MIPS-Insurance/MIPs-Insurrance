@@ -1,6 +1,8 @@
 /* ============================================================
    MIPS Insurance — Responsive Layout
-   Improves desktop, tablet, and mobile presentation.
+   - Tablet rules: max-width 900px
+   - Phone rules: max-width 600px
+   - Detail-page layout rules are also included here
    ============================================================ */
 
 /* ---------- Large screens ---------- */
