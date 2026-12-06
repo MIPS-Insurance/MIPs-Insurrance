@@ -37,9 +37,17 @@ form.addEventListener('submit', async event => {
   const timeout = setTimeout(() => controller.abort(), 12000);
 
   try {
+    const formData = new FormData(form);
+    const subject = formData.get('subject')?.trim();
+    const customerEmail = formData.get('email')?.trim();
+
+    // Use the brief description as the email subject and enable replies to the customer.
+    formData.set('_subject', subject ? `MIPS Quote: ${subject}` : 'New MIPS Insurance Quote Request');
+    formData.set('_replyto', customerEmail || '');
+
     const response = await fetch(form.action, {
       method: 'POST',
-      body: new FormData(form),
+      body: formData,
       headers: { Accept: 'application/json' },
       signal: controller.signal
     });
