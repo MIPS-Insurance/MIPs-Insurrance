@@ -310,10 +310,128 @@ footer {
   color: var(--burgundy-dark);
 }
 
-/* ---------- Mobile adjustments ---------- */
+/* ---------- Coverage section emphasis ---------- */
+.coverage .section-kicker {
+  font-size: 14px;
+  letter-spacing: 2.5px;
+}
+
+.coverage .section-head h2 {
+  font-size: 52px;
+  line-height: 1.12;
+}
+
+/* ---------- Dedicated insurance detail pages ---------- */
+.detail-header {
+  position: sticky;
+  top: 0;
+}
+
+.detail-header .nav-wrap {
+  justify-content: space-between;
+}
+
+.detail-hero {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 80px 24px 55px;
+}
+
+.detail-back {
+  display: inline-flex;
+  margin-bottom: 35px;
+  color: var(--burgundy);
+  font-weight: 700;
+}
+
+.detail-hero h1 {
+  margin: 12px 0 18px;
+  font-size: 64px;
+}
+
+.detail-hero > p {
+  max-width: 720px;
+  font-size: 20px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.detail-content {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 30px 24px 85px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.detail-content article,
+.detail-benefits {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 35px;
+}
+
+.detail-label {
+  color: var(--burgundy-light);
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.detail-content h2 {
+  margin: 12px 0;
+  font-size: 28px;
+}
+
+.detail-content p,
+.detail-benefits li {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.detail-benefits {
+  background: var(--burgundy);
+  color: #ffffff;
+}
+
+.detail-benefits h3 {
+  margin-top: 0;
+}
+
+.detail-benefits li {
+  color: #eadde1;
+  margin-bottom: 12px;
+}
+
+.detail-cta {
+  background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+  color: #ffffff;
+  text-align: center;
+  padding: 65px 24px;
+}
+
+.detail-cta p {
+  color: #eadde1;
+  font-size: 17px;
+}
+
+.detail-cta .btn-primary {
+  background: #ffffff;
+  color: var(--burgundy-dark);
+  margin-top: 12px;
+}
+
 @media (max-width: 900px) {
   .coverage-card.featured {
     transform: none;
+  }
+
+  .detail-content {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -339,5 +457,19 @@ footer {
 
   .quote-form button {
     width: 100%;
+  }
+
+  .coverage .section-head h2,
+  .detail-hero h1 {
+    font-size: 38px;
+  }
+
+  .detail-content {
+    padding: 20px 18px 60px;
+  }
+
+  .detail-content article,
+  .detail-benefits {
+    padding: 24px;
   }
 }
