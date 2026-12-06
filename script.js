@@ -58,7 +58,9 @@ form.addEventListener('submit', async event => {
   }
 });
 
-// Render realistic Lucide line icons
-window.addEventListener('DOMContentLoaded', () => {
-  if (window.lucide) window.lucide.createIcons();
-});
+// Render realistic Lucide line icons. Retry briefly if the CDN script loads late.
+function renderLucideIcons(){
+  if (window.lucide) window.lucide.createIcons({attrs:{'aria-hidden':'true'}});
+}
+window.addEventListener('DOMContentLoaded', renderLucideIcons);
+window.addEventListener('load', renderLucideIcons);
