@@ -1,3 +1,4 @@
+// Mobile navigation menu
 const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 
@@ -14,11 +15,13 @@ document.querySelectorAll('.nav a').forEach(link => {
   });
 });
 
+// Header shadow while scrolling
 const header = document.querySelector('.header');
 window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 20);
 });
 
+// Quote form submission through Formspree
 const form = document.querySelector('#quoteForm');
 const status = document.querySelector('.form-status');
 

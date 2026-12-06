@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Header and main navigation -->
   <header class="header" id="header">
     <div class="nav-wrap">
       <a class="brand" href="#" aria-label="MIPS Insurance home">
@@ -29,6 +30,7 @@
   </header>
 
   <main>
+    <!-- Hero banner: main heading, call-to-action, and trust details -->
     <section class="hero">
       <div class="hero-glow"></div>
       <div class="hero-inner">
@@ -65,6 +67,7 @@
       </div>
     </section>
 
+    <!-- Insurance coverage cards -->
     <section class="coverage" id="coverage">
       <div class="section-head">
         <div><span class="section-kicker">Our coverage</span><h2>Insurance that fits your life</h2></div>
@@ -94,6 +97,7 @@
       </div>
     </section>
 
+    <!-- Why choose MIPS benefits -->
     <section class="why-us" id="why-us">
       <div class="why-image">
         <div class="adviser-art"><div class="plant"></div><div class="desk"></div><div class="person"><b></b><i></i></div><div class="laptop"></div></div>
@@ -110,6 +114,7 @@
       </div>
     </section>
 
+    <!-- Company statistics -->
     <section class="stats" id="claims">
       <div><strong data-count="12000">12,000+</strong><span>Happy clients</span></div>
       <div><strong data-count="98">98%</strong><span>Claims satisfaction</span></div>
@@ -117,6 +122,7 @@
       <div><strong data-count="24">24/7</strong><span>Customer support</span></div>
     </section>
 
+    <!-- Quote request form: submitted securely through Formspree -->
     <section class="quote-section" id="quote">
       <div class="quote-copy">
         <span class="section-kicker">Start today</span>
@@ -124,21 +130,30 @@
         <p>Tell us a little about yourself. A MIPS advisor will help you compare options with no pressure.</p>
       </div>
       <form class="quote-form" id="quoteForm" action="https://formspree.io/f/mwlbkbpe" method="POST">
-        <label>Full name<input name="name" type="text" placeholder="Your Full NameS" required></label>
+        <input type="hidden" name="_subject" value="New MIPS Insurance Quote Request">
+        <label>Full name<input name="name" type="text" placeholder="Your Full Name" required></label>
         <label>Email address<input name="email" type="email" placeholder="Your email@example.com" required></label>
         <label>I'm interested in
           <select name="coverage" required><option value="">Select coverage</option><option>Home Insurance</option><option>Life Insurance</option><option>Health Insurance</option><option>Auto Insurance</option></select>
+        </label>
+        <label>Subject
+          <input name="subject" type="text" placeholder="Brief description of your request" required>
+        </label>
+        <label>Message
+          <textarea name="message" placeholder="Additional details about your insurance needs" required></textarea>
         </label>
         <button class="btn btn-primary" type="submit">Request a quote <span>→</span></button>
         <p class="form-status" role="status"></p>
       </form>
     </section>
 
+    <!-- About MIPS: brand promise and focus -->
     <section class="about" id="about">
       <div class="brand-row"><strong>MIPS</strong><span>Protection. People. Peace of mind.</span></div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer>
     <div class="footer-main">
       <a class="brand footer-brand" href="#"><span class="brand-mark">MIPS</span><span class="brand-name">Insurance</span></a>
@@ -147,6 +162,7 @@
     </div>
     <div class="footer-bottom"><span>© 2026 MIPS Insurance. All rights reserved.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div></div>
   </footer>
+  <!-- End of footer section -->
 
   <script src="script.js"></script>
 </body>
