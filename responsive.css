@@ -1,0 +1,354 @@
+/* ============================================================
+   MIPS Insurance — Responsive Layout
+   Improves desktop, tablet, and mobile presentation.
+   ============================================================ */
+
+/* ---------- Large screens ---------- */
+@media (min-width: 1180px) {
+  .coverage-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 900px) {
+  .header {
+    height: 72px;
+  }
+
+  .nav-wrap {
+    max-width: 100%;
+  }
+
+  .brand-mark {
+    width: 44px;
+    height: 44px;
+  }
+
+  .nav {
+    top: 72px;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 55px;
+  }
+
+  .hero-copy h1 {
+    max-width: 650px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    margin: 20px auto 0;
+  }
+
+  .section-head {
+    align-items: flex-start;
+  }
+
+  .coverage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .coverage-card {
+    border-right: 0;
+  }
+
+  .coverage-card:nth-child(odd) {
+    border-right: 1px solid var(--line);
+  }
+
+  .coverage-card:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .coverage-card.featured {
+    transform: none;
+  }
+
+  .why-us {
+    grid-template-columns: 1fr;
+  }
+
+  .why-image {
+    min-height: 420px;
+  }
+
+  .adviser-art {
+    max-width: 620px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .stats div:nth-child(-n + 2) {
+    margin-bottom: 30px;
+  }
+
+  .quote-section {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-copy {
+    padding-right: 0;
+  }
+
+  .footer-main {
+    align-items: flex-start;
+  }
+
+  .detail-hero-with-image {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .header {
+    height: 64px;
+  }
+
+  .nav-wrap {
+    padding: 0 16px;
+  }
+
+  .brand-name {
+    display: none;
+  }
+
+  .brand-mark {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav {
+    top: 64px;
+  }
+
+  .hero-inner,
+  .coverage,
+  .stats,
+  .quote-section,
+  .detail-hero,
+  .detail-content {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .hero-inner {
+    padding-top: 38px;
+  }
+
+  .hero-copy h1 {
+    margin: 18px 0;
+    font-size: 43px;
+  }
+
+  .hero-copy > p {
+    font-size: 16px;
+  }
+
+  .hero-actions {
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .text-link {
+    width: fit-content;
+  }
+
+  .trust-row {
+    margin-top: 32px;
+  }
+
+  .hero-visual {
+    height: 365px;
+  }
+
+  .photo-card {
+    width: min(330px, 86vw);
+    height: 350px;
+  }
+
+  .floating-card {
+    left: 8px;
+  }
+
+  .section-head {
+    display: block;
+  }
+
+  .section-head h2,
+  .coverage .section-head h2 {
+    font-size: 36px;
+  }
+
+  .section-head > p {
+    margin-top: 18px;
+  }
+
+  .coverage-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coverage-card,
+  .coverage-card:nth-child(odd) {
+    min-height: 300px;
+    border-right: 0;
+  }
+
+  .coverage-card:nth-child(-n + 3) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .coverage-card::before {
+    right: 20px;
+    width: 82px;
+    height: 82px;
+  }
+
+  .coverage-card p {
+    max-width: calc(100% - 100px);
+  }
+
+  .why-image {
+    min-height: 330px;
+    padding: 30px 18px;
+  }
+
+  .adviser-art {
+    height: 360px;
+  }
+
+  .why-copy {
+    padding: 58px 18px;
+  }
+
+  .why-copy h2,
+  .quote-copy h2 {
+    font-size: 36px;
+  }
+
+  .benefit {
+    gap: 14px;
+  }
+
+  .stats {
+    gap: 24px 8px;
+  }
+
+  .stats strong {
+    font-size: 29px;
+  }
+
+  .stats span {
+    display: block;
+    padding: 0 8px;
+  }
+
+  .quote-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .quote-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .quote-form label,
+  .quote-form label:nth-of-type(5),
+  .quote-form button,
+  .form-status {
+    grid-column: 1 / -1;
+  }
+
+  .quote-form button {
+    width: 100%;
+  }
+
+  .footer-main {
+    display: block;
+  }
+
+  .footer-main > p {
+    width: auto;
+    margin: 20px 0;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+  }
+
+  .footer-bottom {
+    display: block;
+  }
+
+  .footer-bottom div {
+    margin-top: 12px;
+  }
+
+  .detail-header .nav-wrap {
+    min-height: 64px;
+  }
+
+  .detail-header .nav-quote {
+    padding: 11px 12px;
+  }
+
+  .detail-hero {
+    min-height: auto;
+    padding-top: 45px;
+  }
+
+  .detail-hero-with-image {
+    gap: 25px;
+  }
+
+  .detail-back {
+    margin-bottom: 24px;
+  }
+
+  .detail-hero h1,
+  .detail-hero-copy h1 {
+    font-size: 40px;
+  }
+
+  .detail-hero > p,
+  .detail-hero-copy > p {
+    font-size: 17px;
+  }
+
+  .detail-hero-image {
+    min-height: 260px;
+  }
+
+  .detail-photo-label {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-content article,
+  .detail-benefits {
+    min-height: auto;
+  }
+}
