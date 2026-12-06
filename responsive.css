@@ -216,27 +216,24 @@
   }
 
   .coverage-card {
-    min-height: 330px;
-    padding-right: 34px;
+    min-height: 310px;
+    padding-right: 112px;
   }
 
   .coverage-card::before {
-    right: 18px;
-    bottom: 58px;
-  }
-
-  .coverage-card p {
-    max-width: 210px;
-  }
-
-  .coverage-card::before {
-    right: 20px;
+    right: 16px;
+    bottom: 82px;
     width: 82px;
     height: 82px;
   }
 
+  .coverage-card > a {
+    left: 26px;
+    bottom: 22px;
+  }
+
   .coverage-card p {
-    max-width: calc(100% - 100px);
+    max-width: 150px;
   }
 
   .why-image {

@@ -116,7 +116,7 @@ h1 {
   overflow: hidden;
   background: #ffffff;
   position: relative;
-  padding-right: 120px;
+  padding-right: 112px;
 }
 
 .coverage-card.featured {
@@ -170,12 +170,18 @@ h1 {
 }
 
 .coverage-card > a {
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
+  position: absolute;
+  left: 26px;
+  bottom: 24px;
+  z-index: 5;
+  width: fit-content;
+  min-height: 30px;
   color: var(--burgundy);
   font-size: 14px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
 }
 
 /* ---------- Why choose MIPS section ---------- */
@@ -280,7 +286,7 @@ h1 {
 .coverage-card p {
   font-size: 15px;
   line-height: 1.7;
-  max-width: 220px;
+  max-width: 165px;
 }
 
 .coverage-card h3 {
@@ -498,8 +504,8 @@ footer {
 .coverage-card::before {
   content: "";
   position: absolute;
-  right: 18px;
-  bottom: 60px;
+  right: 16px;
+  bottom: 82px;
   width: 88px;
   height: 88px;
   border-radius: 50%;
