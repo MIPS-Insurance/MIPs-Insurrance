@@ -536,6 +536,49 @@ footer {
   z-index: 2;
 }
 
+/* ---------- Separate coverage photos from text ---------- */
+.coverage-card {
+  padding-right: 28px;
+}
+
+.coverage-photo {
+  position: absolute;
+  right: 18px;
+  bottom: 82px;
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 10px 25px rgba(69,16,32,.12);
+  z-index: 1;
+}
+
+.coverage-photo-home {
+  background-image: url("https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=300&q=85");
+}
+
+.coverage-photo-life {
+  background-image: url("https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=300&q=85");
+}
+
+.coverage-photo-health {
+  background-image: url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=300&q=85");
+}
+
+.coverage-photo-auto {
+  background-image: url("https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=300&q=85");
+}
+
+.coverage-card p {
+  width: calc(100% - 94px);
+  max-width: 210px;
+}
+
+.coverage-card.featured p {
+  width: calc(100% - 94px);
+}
+
 @media (max-width: 900px) {
   .coverage-card.featured {
     transform: none;
