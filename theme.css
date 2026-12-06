@@ -228,24 +228,18 @@ h1 {
   box-shadow: 0 24px 70px rgba(30, 8, 15, 0.22);
 }
 
+/* Quote form field styling */
 .quote-form input,
-.quote-form select,
-.quote-form textarea {
+.quote-form select {
   border: 1px solid #dacdd0;
   background: #ffffff;
 }
 
 .quote-form input:focus,
-.quote-form select:focus,
-.quote-form textarea:focus {
+.quote-form select:focus {
   outline: none;
   border-color: var(--burgundy-light);
   box-shadow: 0 0 0 3px rgba(155, 64, 87, 0.10);
-}
-
-.quote-form textarea {
-  min-height: 112px;
-  resize: vertical;
 }
 
 .quote-form label:nth-of-type(5) {
