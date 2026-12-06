@@ -375,4 +375,15 @@
   .detail-benefits {
     min-height: auto;
   }
+
+  .coverage-card.featured > a,
+  .coverage-card.featured > a:visited,
+  .coverage-card.featured > a:hover,
+  .coverage-card.featured > a span {
+    color: #ffffff !important;
+  }
+
+  .coverage-card.featured > a {
+    bottom: 18px;
+  }
 }
