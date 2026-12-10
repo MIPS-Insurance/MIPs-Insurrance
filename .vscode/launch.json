@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Run MIPS locally (PHP)",
+            "url": "http://127.0.0.1:8000/index.html",
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Start MIPS local PHP server"
+        }
+    ]
+}

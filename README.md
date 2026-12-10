@@ -7,9 +7,11 @@
 3. Copy `.env.example` to `.env`. No secret values are required for the local lab.
 4. Start the website with the private-file router:
    - Windows/XAMPP: double-click `run-website.bat`. It starts the local server and opens the home page.
+   - VS Code: use **Run MIPS locally (PHP)** (F5) to start the PHP server and open the site.
    - Other environments: run `php -S 127.0.0.1:8000 router.php`.
 5. Open `http://localhost:8000/index.html`.
 
+Do not open `.php` files with a `file://` URL; they must be served through PHP.
 The router blocks direct web access to uploaded documents and saved submissions.
 Apache deployments should also keep the included `.htaccess` protection files enabled.
 
