@@ -29,4 +29,4 @@ Apache deployments should also keep the included `.htaccess` protection files en
 - Save/upload handler: `api/quote-save.php`
 - Success/flash page: `success.php`
 
-Do not commit real environment values or uploaded personal documents(For your safety since this is a working site, and for the school purposes only). The repository includes only `.env.example` variable names.
+Do not commit real environment values or uploaded personal documents, for your safety since this is a working site, and for the school purposes only. The repository includes only `.env.example` variable names.
