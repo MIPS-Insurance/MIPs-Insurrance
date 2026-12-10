@@ -1,0 +1,10 @@
+.env
+/cookies.txt
+/ngrok.exe
+/cloudflared.exe
+/cloudflared-amd64.pkg
+/uploads/**
+!/uploads/.htaccess
+/data/**
+!/data/submissions/
+!/data/submissions/.htaccess

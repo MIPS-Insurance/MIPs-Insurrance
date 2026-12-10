@@ -252,13 +252,35 @@ h1 {
   background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
 }
 
+.quote-copy {
+  align-self: start;
+  padding-top: 18px;
+  color: #ffffff;
+}
+
 .quote-copy .section-kicker {
-  color: #e4bcc6;
+  color: #f0cad3;
+  margin-bottom: 18px;
+}
+
+.quote-copy h1 {
+  color: #ffffff;
+  max-width: 460px;
+  font-size: 52px;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+  text-shadow: 0 2px 18px rgba(30, 8, 15, 0.22);
+}
+
+.quote-copy p {
+  color: rgba(255, 255, 255, 0.82);
 }
 
 .quote-form {
   border-radius: 8px;
   box-shadow: 0 24px 70px rgba(30, 8, 15, 0.22);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
 }
 
 /* Quote form field styling */
@@ -266,6 +288,10 @@ h1 {
 .quote-form select {
   border: 1px solid #dacdd0;
   background: #ffffff;
+  color: #2a2023;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  min-height: 48px;
 }
 
 .quote-form input:focus,
@@ -327,7 +353,33 @@ h1 {
 }
 
 .quote-form label {
-  font-size: 13px;
+  color: #35282c;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.quote-form p,
+.quote-form small {
+  font-family: "DM Sans", sans-serif;
+}
+
+.quote-form p {
+  color: #4f4145;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.quote-form p strong {
+  color: #35151e;
+  font-weight: 700;
+}
+
+.quote-form small {
+  color: #65585b;
+  font-size: 12px;
+  line-height: 1.55;
 }
 
 /* ---------- Footer ---------- */

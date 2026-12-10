@@ -6,7 +6,8 @@
 2. Open a terminal in this folder.
 3. Copy `.env.example` to `.env`. No secret values are required for the local lab.
 4. Start the website with the private-file router:
-   `php -S 127.0.0.1:8000 router.php`
+   - Windows/XAMPP: double-click `run-website.bat`. It starts the local server and opens the home page.
+   - Other environments: run `php -S 127.0.0.1:8000 router.php`.
 5. Open `http://localhost:8000/index.html`.
 
 The router blocks direct web access to uploaded documents and saved submissions.

@@ -145,23 +145,14 @@
       <div><strong data-count="24">24/7</strong><span>Customer support</span></div>
     </section>
 
-    <!-- Quote request form: submitted securely through Formspree -->
+    <!-- Quote request form: securely handled by the local PHP server -->
     <section class="quote-section" id="quote">
       <div class="quote-copy">
         <span class="section-kicker">Start today</span>
         <h2>Let’s find the right coverage for you.</h2>
         <p>Tell us a little about yourself. A MIPS advisor will help you compare options with no pressure.</p>
       </div>
-      <form class="quote-form" id="quoteForm" action="https://formspree.io/f/mwlbkbpe" method="POST">
-        <input type="hidden" name="_replyto" id="replyToEmail">
-        <label>Full name<input name="name" type="text" placeholder="Your Full Name" required></label>
-        <label>Email address<input name="email" type="email" placeholder="Your email@example.com" required></label>
-        <label>I'm interested in
-          <select name="coverage" required><option value="">Select coverage</option><option>Home Insurance</option><option>Life Insurance</option><option>Health Insurance</option><option>Auto Insurance</option></select>
-        </label>
-        <label>Subject
-          <input name="subject" type="text" placeholder="Brief description of your request" required>
-        </label>
+      <form class="quote-form" id="quoteForm" action="quote.php" method="GET">
         <button class="btn btn-primary" type="submit">Request a quote <span>→</span></button>
         <p class="form-status" role="status"></p>
       </form>
